@@ -4,7 +4,7 @@
 
 Meu nome é Ian Felipe, tenho 18 anos, tenho paixão por games e curto desenhar 🎨
 
-Atualmente no 1º período de Ciência da Computação na **CESAR School**
+Atualmente no 2º período de Ciência da Computação na **CESAR School**
 
 ---
 
