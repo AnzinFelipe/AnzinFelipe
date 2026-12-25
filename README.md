@@ -16,16 +16,19 @@ Atualmente no 4º período de Ciência da Computação na **CESAR School**
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=C&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![GDScript](https://img.shields.io/badge/GDScript-%2374267B.svg?style=for-the-badge&logo=godotengine&logoColor=white)
 
 #### Ferramentas:
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=green)
 ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007acc?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-%23000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
 ![Insomnia](https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE)
 ![Clip Studio Paint](https://img.shields.io/badge/ClipStudioPaint-%23CFD3D3.svg?style=for-the-badge&logo=ClipStudioPaint&logoColor=white)
 ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
@@ -34,17 +37,19 @@ Atualmente no 4º período de Ciência da Computação na **CESAR School**
 
 ### No que eu tenho interesse?
 
-Recentemente, estou interessado em aprender e me aprofundar mais nas áreas de Cloud Computing e automação de processos
+Recentemente, estou interessado em aprender e me aprofundar mais nas áreas de automação de processos, análise de dados e game dev
 
 ---
 
-### Projetos que fiz parte:
+### Alguns projetos que fiz parte:
 
 - Jogos feitos em C: [Flower Transport: The Will of the Moon](https://mechanzin.itch.io/flower-transport-the-will-of-the-moon) e [As Lendas Observam](https://github.com/AnzinFelipe/As-lendas-observam)
 
 - Jogo feito no Bitsy: [One Last Wish](https://rafa-cappetta.itch.io/one-last-wish)
 
-- Projeto 1: [FootLink](https://github.com/AnzinFelipe/FootLink)
+- Projeto sobre acessibilidade nos jogos para pessoas com deficiência motora: [FootLink](https://github.com/AnzinFelipe/FootLink)
+
+- Aplicação web sobre gerenciamento de cafeteria da cadeira de Banco de Dados: [Coffee n' Sweets](https://github.com/telmelo/coffee_n_sweets)
 
 ---
 
