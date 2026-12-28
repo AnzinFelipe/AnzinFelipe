@@ -37,7 +37,7 @@ Atualmente no 4º período de Ciência da Computação na **CESAR School**
 
 ### No que eu tenho interesse?
 
-Recentemente, estou interessado em aprender e me aprofundar mais nas áreas de automação de processos, análise de dados e game dev
+Recentemente, estou interessado em aprender e me aprofundar mais nas áreas de desenvolvimento de softwware, análise de dados e GameDev
 
 ---
 
